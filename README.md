@@ -145,3 +145,9 @@ This tool processes publicly available data released by the **European Space Age
 ---
 
 📩 **Support**: For technical questions regarding Sentinel-2 SRFs, contact the [Copernicus User Help Desk](https://sentinels.copernicus.eu/web/sentinel/user-help-desk).
+
+## Related remote sensing software
+
+- [RremoteSensing](https://github.com/yamenetoo/RremoteSensing) — Google Earth Engine, land-cover change and spectral library processing.
+
+If this research is useful to you, consider starring the repository to bookmark it. Feedback and reproducible issue reports are welcome.
