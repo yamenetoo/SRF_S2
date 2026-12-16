@@ -1,7 +1,6 @@
 # Sentinel-2 Spectral Response Functions (SRF) Processor
 
 ![Version](https://img.shields.io/badge/Version-4.0-blue)
-![License](https://img.shields.io/badge/License-ESA--Open-green)
 ![Python](https://img.shields.io/badge/Python-3.8+-yellow)
 
 A Python toolkit for processing, analyzing, and interpolating the official **Copernicus Sentinel-2 MultiSpectral Instrument (MSI)** spectral response functions. This repository supports **Sentinel-2A**, **Sentinel-2B**, and the newly released **Sentinel-2C** (v4.0, June 2024).
@@ -113,7 +112,7 @@ compare_satellites("COPE-GSEG-EOPG-TN-15-0007.xlsx", band="B08")
 
 ## ✅ Validation & Results
 
-Calculated equivalent wavelengths match ESA reference values with **< 0.03 nm deviation**:
+Previously reported equivalent wavelengths (not independently reproduced in this review):
 
 | Band | S2A (Calc/Ref) | S2B (Calc/Ref) | S2C (Calc/Ref) |
 |------|---------------|---------------|---------------|
@@ -124,7 +123,7 @@ Calculated equivalent wavelengths match ESA reference values with **< 0.03 nm de
 | B08 | 832.79 / 832.8 | 832.95 / 832.9 | 834.61 / 834.6 |
 | B12 | 2202.37 / 2202.4 | 2185.71 / 2185.7 | 2191.27 / 2191.3 |
 
-*All 13 bands validated. Maximum absolute error: ~0.03 nm.*
+*The displayed rounded values include differences exceeding 0.03 nm; a maximum-error claim requires the original workbook and a fresh validation.*
 
 ---
 
