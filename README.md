@@ -8,6 +8,10 @@ A Python toolkit for processing, analyzing, and interpolating the official **Cop
 
 ---
 
+## Before running
+
+The [processor source](s2_srf_processor) is currently stored without a `.py` extension. To use the imports below, make a local copy named `s2_srf_processor.py` in your working directory. The Excel workbook is not bundled; obtain the official version separately and supply its actual path. [usage.py](usage.py) is an example fragment and needs the processor import and NumPy import before execution. The ESA data terms do not automatically establish a license for this repository's code.
+
 ## 📥 Data Source & Structure
 
 | Property | Value |
